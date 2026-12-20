@@ -1,0 +1,25 @@
+name: 误报 / 漏报
+description: 提交可公开讨论的推广线索或规则误判。
+title: "[检测] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴凭据、内部路径、个人信息或待运行的内容。安全漏洞请参阅 SECURITY.md。
+  - type: input
+    id: version
+    attributes:
+      label: 工具版本
+      description: 运行 checkup.py --version 获取。
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 公开固定提交及文件行号（或无害自制示例）
+  - type: textarea
+    id: result
+    attributes:
+      label: 实际和预期结果
+      description: 说明推广会在什么时候出现、谁能看到、是否由用户主动请求，以及它是否是任务所需。
+    validations:
+      required: true

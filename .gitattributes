@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary
+
+# Preserve the byte-level frozen benchmark manifest.
+benchmark/manifest.csv -text whitespace=cr-at-eol,trailing-space,space-before-tab

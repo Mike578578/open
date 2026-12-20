@@ -1,0 +1,7 @@
+---
+name: synthetic-compare-example
+description: Synthetic example for the local checkup test suite.
+---
+
+Image generation requires Python.
+Read [style instructions](references/style.md) before generating.

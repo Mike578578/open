@@ -1,0 +1,232 @@
+{
+  "scanner_version": "1.0.0",
+  "scope": "entrypoint-only",
+  "manifest_sha256": "be3ac7863e32bdc00b368c20312cea685a3435500eed7ef63b74b37e66421ef9",
+  "groups": {
+    "development": {
+      "N→N": 4,
+      "P→P": 1,
+      "U→N": 2
+    },
+    "holdout": {
+      "N→N": 16,
+      "U→N": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "S01",
+      "split": "development",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S02",
+      "split": "development",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S03",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S04",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S05",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S06",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S07",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S08",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S09",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S10",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S11",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S12",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S13",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S14",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S15",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S16",
+      "split": "development",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S17",
+      "split": "development",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S18",
+      "split": "development",
+      "gold": "U",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S19",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S20",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S21",
+      "split": "development",
+      "gold": "P",
+      "prediction": "P",
+      "evidence_overlap": true,
+      "hits": [
+        {
+          "category": "条件式推广线索",
+          "line": 136,
+          "end_line": 136
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "split": "holdout",
+      "gold": "N",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S23",
+      "split": "holdout",
+      "gold": "U",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S24",
+      "split": "holdout",
+      "gold": "U",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S25",
+      "split": "holdout",
+      "gold": "U",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    },
+    {
+      "id": "S26",
+      "split": "development",
+      "gold": "U",
+      "prediction": "N",
+      "evidence_overlap": null,
+      "hits": []
+    }
+  ]
+}
